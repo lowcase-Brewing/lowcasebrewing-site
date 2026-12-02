@@ -258,3 +258,14 @@ dialog{border:2px solid var(--pine);border-radius:10px;box-shadow:7px 7px 0 #122
 .story-manifesto .manifesto-closing{font:700 clamp(1.45rem,2.4vw,1.9rem)/1.35 Georgia,"Times New Roman",serif;color:var(--pine);margin:0}
 @media(max-width:1000px){.story-manifesto{grid-template-columns:1fr}.manifesto-copy{max-width:700px;margin:auto}.manifesto-photo{width:100%;max-width:520px;margin:auto}}
 @media(max-width:740px){.story-manifesto{padding:32px 24px;gap:32px}.story-manifesto h3{margin-bottom:24px}.story-manifesto p:not(.eyebrow):not(.manifesto-closing){font-size:1rem}.story-manifesto .manifesto-memory{padding-top:24px;margin-top:28px}}
+
+/* A small invitation to the process behind the pour. */
+.story-craft{grid-column:1 / -1;border-top:1px solid #b9c3a6;padding-top:32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px}
+.story-craft h3{font:700 clamp(1.5rem,2.4vw,1.9rem)/1.25 Georgia,"Times New Roman",serif;letter-spacing:-.025em;margin:0}
+.story-craft p{font-size:1.0625rem;line-height:1.8;color:#435749;margin:0 0 20px}
+.behind-brew{max-width:1080px;margin:0 auto 70px;padding:40px 0 0;border-top:2px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:60px;width:90%}
+.behind-brew .eyebrow{margin-bottom:14px}
+.behind-brew h2{font-size:clamp(2rem,3.2vw,2.75rem)}
+.behind-brew-copy>p:first-child{font-size:1.0625rem;line-height:1.8;color:var(--muted);margin:0 0 22px}
+.brew-cycle{font:italic 1rem/1.7 Georgia,"Times New Roman",serif;color:#725020;margin:24px 0 0}
+@media(max-width:740px){.story-craft{grid-template-columns:1fr;gap:18px;padding-top:28px}.story-craft p{font-size:1rem}.behind-brew{grid-template-columns:1fr;gap:24px;width:88%;margin-bottom:50px;padding-top:32px}.behind-brew-copy>p:first-child{font-size:1rem}}
